@@ -1,43 +1,43 @@
 {
-  "generatedAt": "2026-12-03T16:55:35.882Z",
+  "generatedAt": "2026-12-10T05:18:03.778Z",
   "status": {
     "wti": {
       "state": "ok",
-      "asOf": "2026-12-01",
-      "checkedAt": "2026-12-03T16:55:35.882Z",
-      "releaseDate": "12/2/2026",
-      "nextRelease": "12/9/2026"
+      "asOf": "2026-12-08",
+      "checkedAt": "2026-12-10T05:18:03.778Z",
+      "releaseDate": "12/9/2026",
+      "nextRelease": "12/16/2026"
     },
     "oil-use": {
       "state": "ok",
-      "asOf": "2026-11-27",
-      "checkedAt": "2026-12-03T16:55:35.882Z",
-      "releaseDate": "12/2/2026",
-      "nextRelease": "12/9/2026",
+      "asOf": "2026-12-04",
+      "checkedAt": "2026-12-10T05:18:03.778Z",
+      "releaseDate": "12/9/2026",
+      "nextRelease": "12/16/2026",
       "latestFrom": null
     },
     "commercial": {
       "state": "ok",
-      "asOf": "2026-11-27",
-      "checkedAt": "2026-12-03T16:55:35.882Z",
-      "releaseDate": "12/2/2026",
-      "nextRelease": "12/9/2026",
+      "asOf": "2026-12-04",
+      "checkedAt": "2026-12-10T05:18:03.778Z",
+      "releaseDate": "12/9/2026",
+      "nextRelease": "12/16/2026",
       "latestFrom": null
     },
     "net-imports": {
       "state": "ok",
-      "asOf": "2026-11-27",
-      "checkedAt": "2026-12-03T16:55:35.882Z",
-      "releaseDate": "12/2/2026",
-      "nextRelease": "12/9/2026",
+      "asOf": "2026-12-04",
+      "checkedAt": "2026-12-10T05:18:03.778Z",
+      "releaseDate": "12/9/2026",
+      "nextRelease": "12/16/2026",
       "latestFrom": null
     },
     "spr": {
       "state": "ok",
-      "asOf": "2026-11-27",
-      "checkedAt": "2026-12-03T16:55:35.882Z",
-      "releaseDate": "12/2/2026",
-      "nextRelease": "12/9/2026",
+      "asOf": "2026-12-04",
+      "checkedAt": "2026-12-10T05:18:03.778Z",
+      "releaseDate": "12/9/2026",
+      "nextRelease": "12/16/2026",
       "latestFrom": null
     }
   },
