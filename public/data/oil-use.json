@@ -1,14 +1,14 @@
 {
   "id": "oil-use",
-  "asOf": "2026-12-18",
+  "asOf": "2026-12-25",
   "sourceLabel": "EIA weekly U.S. petroleum products supplied (WRPUPUS2), thousand barrels a day",
   "sourceUrl": "https://www.eia.gov/dnav/pet/hist/LeafHandler.ashx?n=PET&s=WRPUPUS2&f=W",
   "meta": {
-    "releaseDate": "12/23/2026",
-    "nextRelease": "12/30/2026",
+    "releaseDate": "12/30/2026",
+    "nextRelease": "1/6/2027",
     "latestFrom": null
   },
-  "updatedAt": "2026-12-23T20:15:02.978Z",
+  "updatedAt": "2026-12-30T20:55:41.933Z",
   "series": [
     { "date": "1990-11-09", "value": 16588 },
     { "date": "1990-11-16", "value": 17019 },
@@ -1893,6 +1893,7 @@
     { "date": "2026-11-27", "value": 21372 },
     { "date": "2026-12-04", "value": 19853 },
     { "date": "2026-12-11", "value": 19910 },
-    { "date": "2026-12-18", "value": 21829 }
+    { "date": "2026-12-18", "value": 21829 },
+    { "date": "2026-12-25", "value": 20439 }
   ]
 }
